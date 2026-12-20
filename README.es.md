@@ -37,7 +37,7 @@
 | Proyecto | Qué es | Mi parte | Stack |
 | :-- | :-- | :-- | :-- |
 | **[Fashtoll](https://github.com/puj-course/FIS_2610_3513_G4)** | Plataforma que conecta marcas de moda local con compradores conscientes. Equipo de 4. | Arquitecto de software y desarrollador backend. Hice el motor de búsqueda desde cero (Java Stream API), el manejo global de errores y un inicializador de datos por línea de comandos. _[métrica]_ | Java · Spring Boot · PostgreSQL |
-| **[Brightspace-Hashi](https://github.com/alejandrogonzalezo1055/Brightspace-Hashi)** · _en progreso_ | Puente OAuth2 entre EduTrace y Brightspace (D2L), el campus virtual de la universidad. | Autor único. Flujo Authorization Code, tokens en cookies HttpOnly, login con límite de intentos, cliente de la API de Brightspace, sincronización con un backend en Go. | Python · FastAPI · httpx · Pydantic |
+| **[Campus-Hashi](https://github.com/alejandrogonzalezo1055/Campus-Hashi)** · _en progreso_ | Puente OAuth2 entre EduTrace y Brightspace (D2L), el campus virtual de la universidad. | Autor único. Flujo Authorization Code, tokens en cookies HttpOnly, login con límite de intentos, cliente de la API de Brightspace, sincronización con un backend en Go. | Python · FastAPI · httpx · Pydantic |
 
 ### Stack
 
