@@ -38,7 +38,7 @@
 | Project | What it is | My part | Stack |
 | :-- | :-- | :-- | :-- |
 | **[Fashtoll](https://github.com/puj-course/FIS_2610_3513_G4)** | Discovery platform connecting local fashion brands with conscious shoppers. 4-person team. | Software architect and backend developer. Built the search engine from scratch (Java Stream API), global error handling, and a CLI data seeder. _[metric]_ | Java · Spring Boot · PostgreSQL |
-| **[Brightspace-Hashi](https://github.com/alejandrogonzalezo1055/Brightspace-Hashi)** · _in progress_ | OAuth2 bridge between EduTrace and Brightspace (D2L), the university's LMS. | Sole author. Authorization Code flow, tokens in HttpOnly cookies, rate-limited login, Brightspace API client, sync with a Go backend. | Python · FastAPI · httpx · Pydantic |
+| **[Campus-Hashi](https://github.com/alejandrogonzalezo1055/Campus-Hashi)** · _in progress_ | OAuth2 bridge between EduTrace and Brightspace (D2L), the university's LMS. | Sole author. Authorization Code flow, tokens in HttpOnly cookies, rate-limited login, Brightspace API client, sync with a Go backend. | Python · FastAPI · httpx · Pydantic |
 
 ### Stack
 
