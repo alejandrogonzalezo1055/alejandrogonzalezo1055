@@ -6,7 +6,7 @@
 
 <p align="center">
   Backend developer · REST APIs with <b>Spring Boot</b> & <b>FastAPI</b> · OAuth2 integrations<br>
-  Bogotá, Colombia (UTC-5) · <b>Open to freelance projects</b>
+  <b>Open to freelance projects</b>
 </p>
 
 <p align="center">
