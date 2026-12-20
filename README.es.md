@@ -5,8 +5,7 @@
 <h1 align="center">Alejandro González</h1>
 
 <p align="center">
-  Desarrollador backend · APIs REST con <b>Spring Boot</b> y <b>FastAPI</b> · Integraciones OAuth2<br>
-  Bogotá, Colombia (UTC-5) · <b>Disponible para proyectos freelance</b>
+  Desarrollador backend · APIs REST con <b>Spring Boot</b> y <b>FastAPI</b> · Integraciones OAuth2<br> <b>Disponible para proyectos freelance</b>
 </p>
 
 <p align="center">
