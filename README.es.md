@@ -53,6 +53,6 @@
 ---
 
 <p align="center">
-  <i>Si compila a la primera, sospecho.</i><br>
+  <i>Practices makes perfect.</i><br>
   Fuera de la pantalla, califico películas en <a href="https://letterboxd.com/G0nsog/">Letterboxd</a>.
 </p>
