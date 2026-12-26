@@ -53,6 +53,6 @@
 ---
 
 <p align="center">
-  <i>If it compiles on the first try, I get suspicious.</i><br>
+  <i>Practice makes perfect</i><br>
   Off-screen, I rate films on <a href="https://letterboxd.com/G0nsog/">Letterboxd</a>.
 </p>
