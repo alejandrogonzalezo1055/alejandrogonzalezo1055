@@ -9,7 +9,7 @@
 -->
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: light)" srcset="Profile/assets/opcion3-about.svg"><img src="Profile/assets/opcion3-about.svg" alt="" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="Profile/assets/opcion2-about.svg"><img src="Profile/assets/opcion2-about.svg" alt="" width="100%"></picture>
 </p>
 
 <p align="center">
